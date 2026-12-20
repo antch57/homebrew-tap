@@ -1,8 +1,8 @@
 class Agentdeck < Formula
   desc "macOS workspace for coordinating AI harnesses"
   homepage "https://github.com/antch57/agentdeck"
-  url "https://github.com/antch57/agentdeck/releases/download/v0.3.0/agentdeck-0.3.0.tar.gz"
-  sha256 "983c97e1af58c9ed61f4e4c05027d93d67def054c4c09c51f9311013ef314af1"
+  url "https://github.com/antch57/agentdeck/releases/download/v0.4.0/agentdeck-0.4.0.tar.gz"
+  sha256 "8935a087fefe64b965f4b4b09008633f9861e0e9041c62dc415f9cd43f6727d4"
 
   depends_on "gh"
   depends_on "git"
