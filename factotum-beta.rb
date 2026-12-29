@@ -3,8 +3,8 @@ class FactotumBeta < Formula
   # The homepage and url are placeholders that scripts/update_homebrew_formula.py rewrites on every beta release.
   homepage "https://github.com/antch57/factotum"
   license "MIT"
-  url "https://github.com/antch57/factotum/releases/download/v0.1.0-beta.5/factotum-0.1.0-beta.5.tar.gz"
-  sha256 "3897a8d3909eef380714ba0685c5f6f1e0d29495e2218fc48f0740dd2c9fa11d"
+  url "https://github.com/antch57/factotum/releases/download/v0.1.0-beta.6/factotum-0.1.0-beta.6.tar.gz"
+  sha256 "0319e9126752d5cd66fb41380d811c0b74b3ddc16778b9e4059dc8515950301f"
 
   conflicts_with "factotum", because: "both install the factotum and fct commands"
 
