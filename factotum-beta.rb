@@ -1,6 +1,6 @@
 class FactotumBeta < Formula
   desc "Launch a lead agent that coordinates sub-agent groups for each client"
-  # The homepage and url are placeholders that scripts/update_homebrew_formula.py rewrites on every beta release.
+  # The factotum release workflow rewrites url, homepage and sha256. Edit other lines by hand.
   homepage "https://github.com/antch57/factotum"
   license "MIT"
   url "https://github.com/antch57/factotum/releases/download/v0.1.1-beta.4/factotum-0.1.1-beta.4.tar.gz"
@@ -22,6 +22,7 @@ class FactotumBeta < Formula
   def caveats
     <<~EOS
       Factotum needs Claude Code 2.1.295 or newer.
+      Run `factotum setup` once to check the plugins factotum relies on.
     EOS
   end
 
