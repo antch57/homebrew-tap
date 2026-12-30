@@ -1,12 +1,12 @@
-class FactotumBeta < Formula
+class FactotumAT010Beta9 < Formula
   desc "Launch a lead agent that coordinates sub-agent groups for each client"
   # The factotum release workflow rewrites url, homepage and sha256. Edit other lines by hand.
   homepage "https://github.com/antch57/factotum"
   license "MIT"
-  url "https://github.com/antch57/factotum/releases/download/v0.2.0-beta.7/factotum-0.2.0-beta.7.tar.gz"
-  sha256 "cfcfa4fe0fe4042773ae0a62835190bd268226ddf8709600bb440ffb8f111377"
+  url "https://github.com/antch57/factotum/releases/download/v0.1.0-beta.9/factotum-0.1.0-beta.9.tar.gz"
+  sha256 "73b0e4d463ff1f3782653a81895bcb670f6bd0ba703f3da5d5f7318bd30934a7"
 
-  conflicts_with "factotum", because: "both install the factotum and fct commands"
+  keg_only :versioned_formula
 
   depends_on "gh"
   depends_on "git"
