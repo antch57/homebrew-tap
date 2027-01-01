@@ -3,8 +3,8 @@ class FactotumBeta < Formula
   # The factotum release workflow rewrites url, homepage and sha256. Edit other lines by hand.
   homepage "https://github.com/antch57/factotum"
   license "MIT"
-  url "https://github.com/antch57/factotum/releases/download/v0.2.0-beta.20/factotum-0.2.0-beta.20.tar.gz"
-  sha256 "3bd990d99a5ca63be52a8340aa0048f6aa0ba7743d657c0797ffd0dc63e868a6"
+  url "https://github.com/antch57/factotum/releases/download/v0.2.0-beta.21/factotum-0.2.0-beta.21.tar.gz"
+  sha256 "7fca6a8e5f617eeb82bedeb79a8cd692dc9dd1fa98a75114ce9e26fc94843288"
 
   conflicts_with "factotum", because: "both install the factotum and fct commands"
 
